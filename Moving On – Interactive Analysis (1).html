@@ -1,0 +1,85 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Moving On – Interactive Analysis</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#14213d;--card:#22345f;--ink:#fff7ea;--a:#ff8fa3;--b:#ffd166;--c:#7ae7c7;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#fff4e6;--card:#ffe0d6;--ink:#2b2140;--a:#c2255c;--b:#8a5a00;--c:#0b7a63}}
+:root[data-theme="light"]{--bg:#fff4e6;--card:#ffe0d6;--ink:#2b2140;--a:#c2255c;--b:#8a5a00;--c:#0b7a63}
+:root[data-theme="dark"]{--bg:#14213d;--card:#22345f;--ink:#fff7ea;--a:#ff8fa3;--b:#ffd166;--c:#7ae7c7}
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font-family:'Fredoka',system-ui,sans-serif;font-size:clamp(16px,2.2vw,24px)}
+.slide{display:none;height:calc(100% - 64px);padding:4vmin 5vmin;overflow:auto;flex-direction:column;gap:2vmin}
+.slide.on{display:flex;animation:in .4s}@keyframes in{from{opacity:0;transform:translateX(30px)}}
+h2{margin:0;font-size:clamp(28px,5vw,56px);color:var(--a)}.tag{color:var(--b);font-size:.8em;letter-spacing:2px}
+p{margin:0;line-height:1.4}.hint{opacity:.7;font-size:.8em}
+button{font:inherit;background:var(--a);color:#14213d;border:0;border-radius:99px;padding:.5em 1.2em;cursor:pointer;align-self:flex-start}
+.light button,:root[data-theme="light"] button{color:#fff}
+.tabs{display:flex;gap:10px;flex-wrap:wrap}.tabs button{background:var(--card);color:var(--ink)}.tabs button.on{background:var(--a);color:#14213d}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.flip{perspective:900px;height:min(26vh,210px);cursor:pointer}
+.in{position:relative;height:100%;transition:transform .5s;transform-style:preserve-3d}.flip.f .in{transform:rotateY(180deg)}
+.fa,.fb{position:absolute;inset:0;background:var(--card);border-radius:20px;padding:16px;backface-visibility:hidden;display:flex;flex-direction:column;justify-content:center;text-align:center;gap:6px;overflow:auto}
+.fa b{font-size:1.3em;color:var(--b)}.fa i{font-size:2em;font-style:normal}.fb{transform:rotateY(180deg);font-size:.85em;border:2px solid var(--c)}
+ul{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:1.2vmin}li.h{display:none}li.h.s{display:list-item;animation:in .4s}
+.q{font-style:italic;color:var(--b);font-size:1.4em}
+.panel{background:var(--card);border-radius:20px;padding:3vmin;transition:background .5s,color .5s;display:flex;flex-direction:column;gap:12px}
+input[type=range]{width:100%;accent-color:var(--a)}
+nav{position:fixed;left:0;right:0;bottom:0;height:64px;padding:0 3vmin env(safe-area-inset-bottom,0px);display:flex;align-items:center;gap:12px;background:var(--bg);border-top:2px solid var(--card)}
+nav .d{display:flex;gap:8px;flex:1;justify-content:center}.d span{width:12px;height:12px;border-radius:50%;background:var(--card);cursor:pointer}.d span.on{background:var(--a);transform:scale(1.4)}
+</style></head><body>
+<section class="slide on"><div class="tag">MOVING ON · EXTRACT ANALYSIS 🎀</div><h2>Summary</h2>
+<ul id="sum"><li>A narrator watches her best friend, Lucy, get ready to go out.</li><li class="h">She recalls happy days: shopping, restaurants and beach holidays.</li><li class="h">Lucy introduced her to Ken, who was “lost” in a boat accident in Menorca.</li><li class="h">Lucy drifted away and replaced her with a new friend, Sarah.</li><li class="h">Twist: the narrator is a Barbie doll, and Lucy gives her to charity.</li></ul>
+<button data-rev="sum">Next part ▸</button></section>
+
+<section class="slide"><div class="tag">THE HOOK 🎣</div><h2>Opening lines</h2><p class="q">“She was my best friend. But not any more.”</p>
+<p class="hint">Tap each card to see why it hooks us.</p>
+<div class="row"><div class="flip"><div class="in"><div class="fa"><i>💔</i><b>Loss</b></div><div class="fb">A short, blunt sentence signals a broken friendship straight away.</div></div></div>
+<div class="flip"><div class="in"><div class="fa"><i>❓</i><b>Questions</b></div><div class="fb">What went wrong? Why is she only watching from a window?</div></div></div>
+<div class="flip"><div class="in"><div class="fa"><i>🕵️</i><b>Mystery</b></div><div class="fb">Odd details hide the truth, so we read on to solve the puzzle.</div></div></div></div></section>
+
+<section class="slide"><div class="tag">CHARACTERS 🧸</div><h2>Meet the cast</h2><p class="hint">Tap a card to flip it.</p>
+<div class="row"><div class="flip"><div class="in"><div class="fa"><i>👱‍♀️</i><b>Narrator</b></div><div class="fb">A Barbie doll. Loyal, forgiving, lonely and powerless.</div></div></div>
+<div class="flip"><div class="in"><div class="fa"><i>👧</i><b>Lucy</b></div><div class="fb">Her owner. Cheerful at first, now growing up and moving on.</div></div></div>
+<div class="flip"><div class="in"><div class="fa"><i>🏄</i><b>Ken</b></div><div class="fb">The “love of my life”, a toy lost in Lucy’s game.</div></div></div>
+<div class="flip"><div class="in"><div class="fa"><i>😏</i><b>Sarah</b></div><div class="fb">Lucy’s new friend. She laughs at the narrator and replaces her.</div></div></div></div></section>
+
+<section class="slide"><div class="tag">POINT OF VIEW 👀</div><h2>First person, through a doll’s eyes</h2>
+<p>Told as “I”, so we feel her hurt up close. She never says she is a doll, so we are misled until the end. Flip the lines to see the hidden truth.</p>
+<div class="tabs"><button class="on" data-pov="0">What she says</button><button data-pov="1">What it really means</button></div>
+<div class="panel"><p class="povl">“I can see her from my window.”</p><p class="povl">“She burst in to my world.”</p><p class="povl">“I just smiled at her.”</p></div></section>
+
+<section class="slide"><div class="tag">KEY TECHNIQUES 🛠️</div><h2>Six techniques</h2><p class="hint">Tap a card for an example.</p>
+<div class="row"><div class="flip"><div class="in"><div class="fa"><i>🌪️</i><b>Twist ending</b></div><div class="fb">“The plastic bag was placed over my home.”</div></div></div>
+<div class="flip"><div class="in"><div class="fa"><i>⏪</i><b>Flashback</b></div><div class="fb">“That year we went to Menorca…”</div></div></div>
+<div class="flip"><div class="in"><div class="fa"><i>☀️</i><b>Simile</b></div><div class="fb">“Like a ray of sunshine” shows early joy.</div></div></div>
+<div class="flip"><div class="in"><div class="fa"><i>✂️</i><b>Short sentences</b></div><div class="fb">“But not any more.” feels final.</div></div></div>
+<div class="flip"><div class="in"><div class="fa"><i>🎧</i><b>Contrast</b></div><div class="fb">Lucy’s blaring music against the narrator’s silent watching.</div></div></div>
+<div class="flip"><div class="in"><div class="fa"><i>🧩</i><b>Foreshadowing</b></div><div class="fb">Clues: “my world”, “smiled”, sand in “my hair”.</div></div></div></div></section>
+
+<section class="slide"><div class="tag">SETTING 🏠</div><h2>Where does it happen?</h2>
+<div class="tabs"><button class="on" data-set="0">Now</button><button data-set="1">Memories</button></div>
+<div class="panel"><p id="set"></p></div></section>
+
+<section class="slide"><div class="tag">ATMOSPHERE 🌧️</div><h2>How the mood shifts</h2><p class="hint">Drag the slider through the extract.</p>
+<input type="range" id="mood" min="0" max="3" value="0"><div class="panel" id="mp"><b id="mn" style="font-size:1.5em"></b><p id="mt"></p></div></section>
+
+<section class="slide"><div class="tag">THE ENDING 🛍️</div><h2>A sudden, sad twist</h2>
+<div class="panel" id="end"><p class="q">“Lucy! Have you decided what things you are giving to the charity shop?”</p><p id="endt" style="display:none">“…my world went black as the plastic bag was placed over my home.”<br><br>The reveal makes earlier clues click into place. Her helplessness is shocking and bittersweet, and the theme is clear: growing up means leaving some things behind.</p></div>
+<button id="bag">Open the bag 🛍️</button></section>
+
+<nav><button id="pv">◂</button><div class="d" id="dots"></div><button id="nx">▸</button></nav>
+<script>
+var S=[].slice.call(document.querySelectorAll('.slide')),i=0,D=document.getElementById('dots');
+S.forEach(function(_,k){var d=document.createElement('span');d.onclick=function(){go(k)};D.appendChild(d)});
+function go(k){i=Math.max(0,Math.min(S.length-1,k));S.forEach(function(s,j){s.classList.toggle('on',j==i);D.children[j].classList.toggle('on',j==i)})}
+go(0);pv.onclick=function(){go(i-1)};nx.onclick=function(){go(i+1)};
+document.onkeydown=function(e){if(e.key=='ArrowRight')go(i+1);if(e.key=='ArrowLeft')go(i-1)};
+document.addEventListener('click',function(e){var f=e.target.closest('.flip');if(f)f.classList.toggle('f');
+var r=e.target.dataset.rev;if(r){var h=document.querySelector('#'+r+' li.h:not(.s)');if(h)h.classList.add('s');if(!document.querySelector('#'+r+' li.h:not(.s)'))e.target.style.display='none'}
+if(e.target.dataset.pov!=null){var P=["“I can see her from my window.”","“She burst in to my world.”","“I just smiled at her.”"],R=["The dolls’ house window.","Lucy opened the dolls’ house.","A doll can’t change its expression."],v=+e.target.dataset.pov;document.querySelectorAll('.povl').forEach(function(p,k){p.textContent=v?R[k]:P[k]});tab(e.target)}
+if(e.target.dataset.set!=null){document.getElementById('set').innerHTML=e.target.dataset.set=='0'?'Lucy’s bedroom, inside the dolls’ house. The small “world” shows how limited the narrator’s life is, and a bedroom suits a child growing up.':'Menorca beach, restaurants, shops, car drives and the family home appear only in flashbacks.';tab(e.target)}});
+function tab(b){[].forEach.call(b.parentNode.children,function(x){x.classList.toggle('on',x==b)})}
+document.querySelector('[data-set="0"]').click();
+var M=[["Wistful","Fond memories with a sad edge.","#2b3a67"],["Tragic","Ken’s loss is solemn, with a hint of the odd.","#4a2a57"],["Lonely","Being replaced and laughed at hurts.","#2f4a4a"],["Bleak","“My world went black.”","#000"]];
+function mm(){var m=M[mood.value];mn.textContent=m[0];mt.textContent=m[1];mp.style.background=m[2];mp.style.color='#fff7ea'}mood.oninput=mm;mm();
+bag.onclick=function(){endt.style.display='block';end.style.background='#000';end.style.color='#fff7ea';bag.style.display='none'};
+</script></body></html>
